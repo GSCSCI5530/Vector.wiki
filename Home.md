@@ -1,2 +1,9 @@
-Welcome to the Vector wiki!
+
 [[Log | Megan]]
+
+[[Log | Chan]]
+
+[[Log | Edgar]]
+
+
+[[Log | Josh]]
