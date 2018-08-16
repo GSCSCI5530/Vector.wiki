@@ -1,9 +1,9 @@
 
-[[Log | Megan]]
+[[Megan | Megan]]
 
-[[Log | Chan]]
+[[Chan | Chan]]
 
-[[Log | Edgar]]
+[[Edgar | Edgar]]
 
 
-[[Log | Josh]]
+[[Josh | Josh]]
