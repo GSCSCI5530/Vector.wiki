@@ -1,7 +1,7 @@
 ![](https://www.google.com/url?sa=i&rct=j&q=&esrc=s&source=images&cd=&cad=rja&uact=8&ved=2ahUKEwj-05Tau4HdAhWNuVkKHboUCPQQjRx6BAgBEAU&url=https%3A%2F%2Fwww.tubefilter.com%2F2018%2F05%2F14%2Fjake-paul-business-advisers-dad-team-10-riff%2F&psig=AOvVaw0t_QWJQwebBUyWHmn57xYa&ust=1535055017351420)
 
-Name: Pierce Dawson\n
-Sex: Male\n
+Name: Pierce Dawson<br/>
+Sex: Male<br/>
 Age: 23
 Occupation: Self-proclaimed Socialite
 Marriage: Single
