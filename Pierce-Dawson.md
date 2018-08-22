@@ -11,6 +11,7 @@ College dropout, self-proclaimed socialite who is the sole inheritor of billions
 
 Highlights:<br/>
 -Rich<br/>
+-Young<br/>
 -Not technical<br/>
 -Not intelligent<br/>
 -Lots of guests<br/>
