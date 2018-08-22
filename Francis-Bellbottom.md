@@ -1,0 +1,1 @@
+Retired Air Force officer. Age is 74. He owns a couple homes and recently purchased a smart home. Financially well off due to intellegent financial investments. He is looking to save time and stress. Remotely connecting to home appliances saves walking time and money.
