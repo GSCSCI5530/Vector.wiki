@@ -16,6 +16,6 @@ Our project is based on building a user interface for a homeowner who has an iss
 # Personas
 [[Pierce Dawson| Pierce Dawson]]
 
-[[Francis Bellbottom| Francis Bellbottom]]
+[[Francis Bellbottom| Francis Bellbottom]] : Retired Air Force officer. Age is 74. He owns a couple homes and recently purchased a smart home. Financially well off due to intellegent financial investments. He is looking to save time and stress. Remotely connecting to home appliances saves walking time and money.
 
-[[Leigh Ying| Leigh Ying]]
+[[Leigh Ying| Leigh Ying]] :
