@@ -1,4 +1,4 @@
-![](https://www.dropbox.com/s/txo1c498eow41r0/asianlady.jpg?dl=0)
+![](https://www.dropbox.com/s/txo1c498eow41r0/asianlady.jpg)
 
 <br/>
 Name: Leigh Ying <br/>
