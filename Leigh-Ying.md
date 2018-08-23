@@ -1,17 +1,17 @@
-![](https://goo.gl/images/oBi1XZ)
+![](https://images.pexels.com/photos/1251090/pexels-photo-1251090.jpeg)
 
-Name: Francis Bellbottom 
-Sex: Male 
-Age: 68 
-Occupation: Retired 
-Marriage: Married 
-Ethnicity: Caucasian 
-Profile: 
-Francis Bellbottom is retired. He owns a couple homes and recently purchased a smart home. Financially well off due to intellegent financial investments. He is always looking for the best ways to save time and stress. He minimally familiarizes himself with the newest tech. Hosts many family reunions at either one of his homes.
+<br/>
+Name: Francis Bellbottom <br/>
+Sex: Male <br/>
+Age: 68 <br/>
+Occupation: Retired <br/>
+Marriage: Married <br/>
+Ethnicity: Caucasian <br/>
+Profile: <br/>
+    Francis Bellbottom is retired. He owns a couple homes and recently purchased a smart home. Financially well off due to intellegent financial investments. He is always looking for the best ways to save time and stress. He minimally familiarizes himself with the newest tech. Hosts many family reunions at either one of his homes.
 
 Highlights:
-
-Financial status is high class
-Technical skills are below average
-Intelligent
-Family man
+- Financial status is high class 
+- Technical skills are below average 
+- Intelligent 
+- Family man 
