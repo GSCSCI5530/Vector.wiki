@@ -1,4 +1,4 @@
-![](https://www.dropbox.com/s/txo1c498eow41r0/asianlady.jpg?dl=0)
+![](https://uc89abc32003e4f8ebb3084f72a0.previews.dropboxusercontent.com/p/thumb/AAJ-YU7QHHQ0B3KOAImL3dle8TS4TZ9_GVcOy87s4PiqHelr570dUd2PPHdjcHXzO60r6WWdzhlz9Q6RTGmuY-EASwVPwMzCGSLiXDLD2hsAz9r1ZsKiWRHbMOi_J1PETQvKamM1eAEchXNfigCsZQc3kHLOr9-oDWuh1JsFfuTU07iIuzAFMC5-TimeeC04OvcONszxnxp8xSu3e7K5PzCyenMwww6L5Ch3cFiAsCtARw/p.jpeg?size=1600x1200&size_mode=3)
 
 <br/>
 Name: Leigh Ying <br/>
