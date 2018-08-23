@@ -7,10 +7,10 @@ Occupation: Retired <br/>
 Marriage: Married <br/>
 Ethnicity: Caucasian <br/>
 Profile: <br/>
-Francis Bellbottom is retired. He owns a couple homes and recently purchased a smart home. Financially well off due to intellegent financial investments. He is always looking for the best ways to save time and stress. He minimally familiarizes himself with the newest tech. Hosts many family reunions at either on of his homes a year.
+    Francis Bellbottom is retired. He owns a couple homes and recently purchased a smart home. Financially well off due to intellegent financial investments. He is always looking for the best ways to save time and stress. He minimally familiarizes himself with the newest tech. Hosts many family reunions at either on of his homes a year.
 
 Highlights:
 - Financial status is high class 
 - Technical skills are below average 
-- Intelligenct 
+- Intelligent 
 - Family man 
