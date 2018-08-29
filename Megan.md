@@ -5,3 +5,7 @@ Next meeting: Plan out design and meetings for the future
 Aug 21 - Create project description and personas
 
 Aug 22 - Develop project description a bit more for final turn in. 
+
+Aug 27 - Come up with ideas for original project plan. 
+
+Aug 28 - Meeting with Dr. Su about new project idea, Quiz-Bowl project. Gather ideas and responses from the client(Dr. Su).
