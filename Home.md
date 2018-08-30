@@ -11,9 +11,7 @@
 
 # Project Description
 
-Our project is based on building a user interface for a homeowner who has an issue with handling multiple smart devices and keeping them secure. Instead of a user having to access multiple smart devices applications they will be able to go to one place that they can access all devices into the same place. If they are using too much energy on a specific device there is going to be an alert sent to them. We also would be able to create a secure back-end so that all devices and data is encrypted.
-
-Many different types of users would be able to use this application to manage all devices in one easy to access place. 
+We are going to create a Quiz Bowl Management System for Universities to use to host quiz bowls for groups of students. Our client had a need for a new, better way to maintain and store all information for a quiz bowl to be held. We will create an application so that Moderators can manage the system, users can register themselves and their team for different events themselves. We will also use it as a past event management. This will serve the purpose of inviting new users in by showing them past events and also as a "Wall of Fame" for past teams and members to prove they have done well in these competitions. 
 
 # Personas
 [[Pierce Dawson| Pierce Dawson]]
