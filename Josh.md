@@ -1,5 +1,6 @@
 ### 8/29/18  Project Assigned by Dr. Su
 * Have a basic install of Django working (wipes brow)
+* https://www.djangoproject.com/
 * %HOMEPATH%\.virtualenvs\djangodev\Scripts\activate.bat
 ### 8/23/18
 * Leigh Ying persona created.
