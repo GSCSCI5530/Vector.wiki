@@ -2,15 +2,15 @@
 <br/>
 Name: Francis Bellbottom <br/>
 Sex: Male <br/>
-Age: 68 <br/>
-Occupation: Retired <br/>
+Age: 55 <br/>
+Occupation: High School Dean <br/>
 Marriage: Married <br/>
 Ethnicity: Caucasian <br/>
 Profile: <br/>
-    Francis Bellbottom is retired. He owns a couple homes and recently purchased a smart home. Financially well off due to intellegent financial investments. He is always looking for the best ways to save time and stress. He minimally familiarizes himself with the newest tech. Hosts many family reunions at either one of his homes.
+    Francis Bellbottom is a deticated high school Dean. He cares substancially about the future leaders of this country. He enjoys to find ways to motivate students to seek more education. Francis is very well loved by his staff and a great boss. He takes the time to familiarize himself with most of the students in his high school. Students usually high five him. He wants to create a fun way for students to learn, so he sought out our product. He believes our product will constructively help students to learn and compete with eachother.
 
 Highlights:
-- Financial status is high class 
-- Technical skills are below average 
-- Intelligent 
-- Family man 
+- Financial status: medium class 
+- Technical skills: below average 
+- Intelligent
+- Family man
