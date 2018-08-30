@@ -9,3 +9,7 @@ Aug 22 - Develop project description a bit more for final turn in.
 Aug 27 - Come up with ideas for original project plan. 
 
 Aug 28 - Meeting with Dr. Su about new project idea, Quiz-Bowl project. Gather ideas and responses from the client(Dr. Su).
+
+Aug 29 - Meeting with Chan and Edgar about design layout. Using the new Quiz Bowl idea as the base. Create ideas about what layouts we want per page. 
+
+Aug 30 - Update Project description with the new project information.
