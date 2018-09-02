@@ -1,4 +1,5 @@
 ### 8/29/18  Project Assigned by Dr. Su
+* Leigh ying persona updated.
 * Have a basic install of Django working (wipes brow)
 * https://www.djangoproject.com/
 * %HOMEPATH%\.virtualenvs\djangodev\Scripts\activate.bat
