@@ -1,3 +1,6 @@
+### 9/5/2018 Created a Discord Server 
+* Please join the [Discord Server](https://discord.gg/Hvz3qTD) so that we may communicate real time.
+* https://discord.gg/Hvz3qTD
 ### 8/29/18  Project Assigned by Dr. Su
 * Leigh ying persona updated.
 * Have a basic install of Django working (wipes brow)
