@@ -13,3 +13,5 @@ Aug 28 - Meeting with Dr. Su about new project idea, Quiz-Bowl project. Gather i
 Aug 29 - Meeting with Chan and Edgar about design layout. Using the new Quiz Bowl idea as the base. Create ideas about what layouts we want per page. 
 
 Aug 30 - Update Project description with the new project information.
+
+Sept 06 - Working on the initial design requirement due tomorrow. 
