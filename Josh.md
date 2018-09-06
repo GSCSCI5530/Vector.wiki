@@ -1,3 +1,7 @@
+### 9/6/2018 Created a whiteboard on tutorials point.
+* We can share graphics and sketches here as well as voice and video chat
+* https://www.tutorialspoint.com/whiteboard.htm
+* You join the board named:  GSCSCI5530/Vector
 ### 9/5/2018 Created a Discord Server 
 * Please join the [Discord Server](https://discord.gg/Hvz3qTD) so that we may communicate real time.
 * https://discord.gg/Hvz3qTD
