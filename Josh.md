@@ -1,3 +1,6 @@
+### 9/7/2018 Design Notes
+* Background color 041e42
+* Started the master Layout using a 16:9 aspect ratio with a Full HD resolution 1920x1080
 ### 9/6/2018 Created a whiteboard on tutorials point.
 * We can share graphics and sketches here as well as voice and video chat
 * https://www.tutorialspoint.com/whiteboard.htm
