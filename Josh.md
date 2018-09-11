@@ -1,3 +1,6 @@
+### 9/10/2018 Some Screens
+* Created a few screens for Login, Registration, and Scoreboard with some trepidation. 
+They can be found under Detailed designs.
 ### 9/7/2018 Design Notes
 * Background color 041e42
 * Started the master Layout using a 16:9 aspect ratio with a Full HD resolution 1920x1080
