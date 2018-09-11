@@ -1,3 +1,7 @@
+### 9/11/2018 For Thursday
+* UML Diagram
+* Definition of use Cases
+* Requirements engineering
 ### 9/10/2018 Some Screens
 * Created a few screens for Login, Registration, and Scoreboard with some trepidation. 
 They can be found under Detailed designs.
