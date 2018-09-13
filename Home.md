@@ -21,3 +21,7 @@ We are going to create a Quiz Bowl Management System for Universities to use to 
 [[Leigh Ying| Leigh Ying]]
 
 # [[Notes| Notes]]
+
+[[Meeting Times | Meeting Times]]
+
+[[Meeting Minutes | Meeting Minutes]]
