@@ -15,3 +15,7 @@ Aug 29 - Meeting with Chan and Edgar about design layout. Using the new Quiz Bow
 Aug 30 - Update Project description with the new project information.
 
 Sept 06 - Working on the initial design requirement due tomorrow. 
+
+Sept 12 - Worked on Component Diagram, Discussing the Architeture, and Updating the detailed design document.
+
+Sept 13 - Class Work with group and ask Dr. Su questions.
