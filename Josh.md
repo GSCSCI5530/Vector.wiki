@@ -1,3 +1,8 @@
+### 9/15/2018 SRS edits
+* Added Actors and Goals for Registration System
+* Purpose of document
+* Added scope
+* Added definitions and acronyms
 ### 9/11/2018 For Thursday
 * UML Diagram
 * Definition of use Cases
