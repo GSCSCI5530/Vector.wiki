@@ -1,3 +1,7 @@
+### 9/20/2018
+* Use cases for Administrator Added to SRS document.
+* SSD's for Administrator added to SRS document.
+* Domain model created and added to SRS document.
 ### 9/15/2018 SRS edits
 * Added Actors and Goals for Registration System
 * Purpose of document
