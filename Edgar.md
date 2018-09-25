@@ -11,3 +11,18 @@ Aug 29<br/>
 - Group meeting.
 - Work on initial design
 - Update personas
+
+Sep 6 <br/>
+- Group meeting / meeting with Dr. Su
+- Actor goal list
+
+Sep 13 <br/> 
+- Use Case
+
+Sep 18 <br/> 
+- Meeeting with Dr. Su
+- What consumer wants for quiz bowl
+- SSD diagrams were corrected
+
+Sep 21 <br/>
+- Requirements were finished
