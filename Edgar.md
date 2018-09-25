@@ -14,11 +14,16 @@ Aug 29<br/>
 
 Sep 6 <br/>
 - Group meeting / meeting with Dr. Su
-- Actor goal list
+- Detailed design
+- Began actor goal list
+
+Sep 13 <br/>
+- Meeting with Dr. Su
 
 Sep 14 <br/> 
 - Group meeting
 - Use Cases were updated
+- Went over understanding requirements
 
 Sep 18 <br/> 
 - Meeeting with Dr. Su
