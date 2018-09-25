@@ -16,8 +16,9 @@ Sep 6 <br/>
 - Group meeting / meeting with Dr. Su
 - Actor goal list
 
-Sep 13 <br/> 
-- Use Case
+Sep 14 <br/> 
+- Group meeting
+- Use Cases were updated
 
 Sep 18 <br/> 
 - Meeeting with Dr. Su
