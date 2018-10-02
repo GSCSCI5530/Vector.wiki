@@ -1,3 +1,6 @@
+### 10/1/2018
+* Met with Su to further understand what the software project actually is. We were are the completely wrong track and the entire project is basicaly scrapped at this point. 
+* Starting over.
 ### 9/20/2018
 * Use cases for Administrator and General Public Added to SRS document.
 * SSD's for Administrator and General Public  added to SRS document.
