@@ -1,3 +1,6 @@
+### 10/12/2018
+* Have an eventmanager prototype app running and deployed to gsquizbowl.pythonanywhere.com 
+* Currently this app lists events and has an admin page for adding and editing events under the /admin subdirectory
 ### 10/1/2018
 * Met with Su to further understand what the software project actually is. We were are the completely wrong track and the entire project is basically scrapped at this point. The Client's changing desires has forced to start over completely.
 * Starting over.
