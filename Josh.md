@@ -1,3 +1,33 @@
+### 10/14/2014
+* That was great meeting we had today. It was nice to have us all in the same room working together like that. Lets do that again real soon.
+
+check out [Prototype](http://gsquizbowl.pythonanywhere.com)
+
+I've broken this down hopefully this is a fair assignment of the work load. If you want to switch anything up just let me know and we can work something out.
+
+### Try to get these done by next class and we'll be in a really good place.
+
+Refer to the document I've shared with you for examples.
+
+### Chan
+1. Use Cases
+2. Use Case Diagrams
+
+### Megan
+1. Domain Diagram
+2. Domain Analysis
+
+### Edgar 
+1. Sequence Diagram
+2. System Sequence Diagram
+
+### Josh
+1. Prototype 
+2. Event Detail View
+3. User specific view if I have time.
+
+***
+
 ### 10/12/2018
 * Have an eventmanager prototype app running and deployed to gsquizbowl.pythonanywhere.com 
 * Currently this app lists events and has an admin page for adding and editing events under the /admin subdirectory
