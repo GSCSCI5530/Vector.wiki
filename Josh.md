@@ -25,6 +25,7 @@ Refer to the document I've shared with you for examples.
 1. Prototype 
 2. Event Detail View
 3. User specific view if I have time.
+4. Registered user view  --  once I figure out what this is.
 
 ***
 
