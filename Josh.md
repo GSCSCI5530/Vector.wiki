@@ -1,6 +1,7 @@
 ### 10/15/2018
 * Added issues for everyone's current responsibilities.
 * Also updated the project Kanban
+* Completed a basic detailed view for the events.  
 ### 10/14/2018
 * That was great meeting we had today. It was nice to have us all in the same room working together like that. Lets do that again real soon.
 
