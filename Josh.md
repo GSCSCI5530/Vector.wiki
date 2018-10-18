@@ -1,3 +1,6 @@
+### 10/17/2018
+* Ability to create new events from a form on the page now.
+* Ability to Edit existing events from a form on the page.
 ### 10/15/2018
 * Added issues for everyone's current responsibilities.
 * Also updated the project Kanban
