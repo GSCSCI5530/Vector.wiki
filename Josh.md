@@ -1,4 +1,6 @@
 ### 10/17/2018
+* Project Management Document is complete and appended to the SRS
+### 10/17/2018
 * Ability to create new events from a form on the page now.
 * Ability to Edit existing events from a form on the page.
 ### 10/15/2018
