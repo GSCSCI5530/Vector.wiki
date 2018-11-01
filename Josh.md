@@ -1,3 +1,12 @@
+### 10/31/2018
+* Implemented basic search functionality.
+* Changed the design on the main page to exclude the post details and have a blue background
+### 10/30/2018
+* Added links for the login , signup and logout to the main page.
+### 10/29/2018
+* Added functionality for login
+* Added functionality for signup
+* Added functionality for logout
 ### 10/28/2018
 * Project Management Document is complete and appended to the SRS
 ### 10/17/2018
