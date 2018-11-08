@@ -1,3 +1,11 @@
+### 10/07/2018
+* RSVP button now changes to "You're attending this event" if person has RSVP'd
+* The edit button no longer shows up unless staff member is authenticated.
+### 10/06/2018
+* Got Chan up to speed with the Github workflow.
+### 10/04/2018
+* Had a meeting with Megan and Chan
+* Rudimentary RSVP abilities working
 ### 10/31/2018
 * Implemented basic search functionality.
 * Changed the design on the main page to exclude the post details and have a blue background
