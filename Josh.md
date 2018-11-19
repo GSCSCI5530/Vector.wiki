@@ -2,6 +2,7 @@
 * Redeployed to server with a new gsem.pythonanywhere.com.
 * Integrated Edgar's changes.
 * Updated CRC document with new table of contents.
+* Issues updated
 ### 10/07/2018
 * RSVP button now changes to "You're attending this event" if person has RSVP'd
 * The edit button no longer shows up unless staff member is authenticated.
