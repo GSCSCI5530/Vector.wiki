@@ -1,3 +1,8 @@
+### 10/20/2018
+* A new layout using flex boxes for event_list.html
+* The layout can be toggled
+* Button styles have been unified
+* Button locations have been tweaked a little.
 ### 10/19/2018
 * Redeployed to server with a new gsem.pythonanywhere.com.
 * Integrated Edgar's changes.
