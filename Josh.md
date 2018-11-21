@@ -3,10 +3,12 @@
 * The layout can be toggled
 * Button styles have been unified
 * Button locations have been tweaked a little.
+* Added sample events to the application
+* Added Screenshots to the SRS
 ### 10/19/2018
 * Redeployed to server with a new gsem.pythonanywhere.com.
 * Integrated Edgar's changes.
-* Updated CRC document with new table of contents.
+* Updated SRS document with new table of contents.
 * Issues updated
 ### 10/07/2018
 * RSVP button now changes to "You're attending this event" if person has RSVP'd
