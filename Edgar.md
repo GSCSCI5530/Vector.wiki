@@ -32,7 +32,9 @@ Sep 18 <br/>
 
 Sep 21 <br/>
 - Requirements were finished
+<br/>
 ---------------------------------------------------<br/>
+
 Oct 1 <br/>
 - Met with Dr. Su. Missunderstood project, scrapped all work. Fresh restart.
 
