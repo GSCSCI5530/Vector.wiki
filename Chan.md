@@ -1,16 +1,17 @@
-8/22/2018 <br/>
-Added assigned persona to GitHub<br/>
-Logged previous meeting and work distribution <br/>
-<br/> 
-8/27/2018 <br/>
-Researched more about the original idea, but ran into a few libraries that trivialize project<br/>
-Logged previous meeting and work distribution <br/>
-<br/> 
-8/28/2018 <br/>
-Dr.Su proposed new project idea with Quiz Bowl, Meghan went to the meeting, but I was unable due to work<br/>
-Logged previous meeting and work distribution <br/>
-<br/> 
-8/29/2018 <br/> 
-Meeting with Megan and Edgar about design layout, took the leading role during idea brainstorming. 
-Decided to do a breakdown of the project into 2 different parts, where they would be individual entities that operate together. <br/> 
-First is the registration website that lets people register for events and look at previous winners and other functionalities. The next software is the Quizbowl software that is a separate entity that interfaces with registration nicely. This is done so other software like Quizbowl can be added later on to interface with the registration easily. <br/> 
+08/22/2018-Added Personas
+09/19/2018-Added Use Cases for QMS
+09/21/2018-Added SSDs for QMS
+10/15/2018-Added Overview
+10/15/2018-Added Product Perspective
+10/16/2018-Added New Use Cases
+10/22/2018-Social Media Sharing
+10/26/2018-fixed bug with anchor tags not displaying
+11/02/2018-Added Email Sharing
+11/12/2018-Added User Commenting
+11/15/2018-Created Presentation and Speech
+11/17/2018- Added Profanity Filter
+11/22/2018-fixed bug with uploading pictures via. admin page
+11/23/2018-Added Ability to Add Pictures Via. Form
+12/01/2018-Added AI That Moderates Commenting System
+12/05/2018-Added Testing
+12/06/2018-Finalized Presentation and Speech
