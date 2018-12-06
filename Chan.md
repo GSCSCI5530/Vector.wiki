@@ -1,4 +1,4 @@
-08/22/2018-Added Personas <br>
+<br> 08/22/2018-Added Personas </br>
 09/19/2018-Added Use Cases for QMS
 09/21/2018-Added SSDs for QMS
 10/15/2018-Added Overview
